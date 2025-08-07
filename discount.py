@@ -15,8 +15,8 @@ def calculate_discount(price, discount_percent):
 
     return price
 
-price = int(input("Enter the price of the item: "));
-discount_percent = int(input("Enter the discount percentage on the price of the item: "));
+price = float(input("Enter the price of the item: "));
+discount_percent = float(input("Enter the discount percentage on the price of the item: "));
 
 
 print(f"Your final Price is {calculate_discount(price, discount_percent)}");
